@@ -95,11 +95,14 @@
       <h2>5. Payments, Load, and Fees</h2>
       <ul>
         <li>Customers pay by cash or by the payment methods shown in the App (including GCash and other supported methods). For Cash / GCash paid direct to Rider / Seller, HATID does not hold the payment.</li>
-        <li>Riders and Sellers use Load (in-app balance) to operate. Load is topped up through the payment methods shown in the App. Top-up via PayMongo / HitPay checkout.</li>
-        <li>Top-ups are processed by our payment processors (PayMongo and HitPay). HATID does not see or store your full bank account or card numbers.</li>
+        <li>Riders and Sellers use Load (in-app balance) to operate. Load is topped up through the payment methods shown in the App.</li>
+        <li>Top-ups may be processed by our payment processors (PayMongo and HitPay), where available, subject to their availability and approval. HATID does not see or store your full bank account or card numbers.</li>
         <li>A transaction fee may apply to top-ups. No fee breakdown is shown before payment. Only the You Pay amount and a note are shown before you confirm. The exact fee is shown on your receipt after payment. The final amount you pay is always shown before you confirm.</li>
         <li>Load is non-transferable except as described in the App (for example, approved refunds and approved bonuses). Load has no cash value outside the App and cannot be exchanged for cash except through approved refund flows.</li>
         <li>Tips are optional. A tip goes to the Rider in full. HATID takes no commission on tips.</li>
+        <li><strong>Manual Top-Up:</strong> Where Manual is enabled in a province, Riders and Sellers may top-up by downloading the province QR code, importing it in GCash or Maya app only, paying, and uploading a GCash or Maya receipt screenshot. Other bank / app receipts are not supported yet.</li>
+        <li>The app reads the receipt on the device (OCR) to extract the reference number, amount, and date, based on the GCash or Maya receipt format. The receipt image is not uploaded or stored. The brand name on the receipt is not required - the format is what is checked.</li>
+        <li><strong>Manual Top-Up approval:</strong> If Auto Approve is ON and all checks pass, including same-day receipt date, Load is credited at once. If Auto Approve is OFF, the request goes to Superadmin for manual review, and an older receipt date may be accepted. All failures show a single generic message: "Invalid receipt".</li>
       </ul>
 
       <h2>6. Cancellations and Refunds</h2>

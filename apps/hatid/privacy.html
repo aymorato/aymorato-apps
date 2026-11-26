@@ -76,6 +76,7 @@
       <ul>
         <li>Order details: items, quantities, prices, delivery address, pickup address, order status, and order history.</li>
         <li>Payment details: payment method used, top-up amounts, Load balance, Load adjustments, refunds, tips, and receipts. We do NOT store your full bank account number, card number, or card PIN.</li>
+        <li>Manual Top-Up: reference number, amount, date, sender name, province, and approval status from a GCash or Maya receipt you upload. The receipt image itself is not uploaded or stored.</li>
         <li>Promo, referral, and Sponsored records tied to your account.</li>
         <li>Support messages and chat messages related to an order.</li>
       </ul>
@@ -98,7 +99,8 @@
 
       <h3>1.5 Photos and files (you upload them)</h3>
       <ul>
-        <li>Profile photos, store photos, product photos, item photos (Padala), ID photos, vehicle photos, and top-up receipts.</li>
+        <li>Profile photos, store photos, product photos, item photos (Padala), ID photos, and vehicle photos.</li>
+        <li>Manual Top-Up receipt images from GCash or Maya are read on your device (OCR) and are NOT uploaded or stored. Only the extracted reference number, amount, date, and sender name are sent to verify the top-up and prevent duplicate use.</li>
         <li>Photos are stored in secure cloud storage (Firebase Storage). Only the people who need to see a photo for an order or approval can see it (for example, the Customer and Rider of a job, and Admins for approval).</li>
       </ul>
 
@@ -114,7 +116,7 @@
       <ul>
         <li>Create and manage your account, and verify your identity.</li>
         <li>Show you orders, jobs, stores, and Riders in your province.</li>
-        <li>Process payments, top-ups, Load, refunds, tips, and receipts (via PayMongo, HitPay and Firebase).</li>
+        <li>Process payments, top-ups, Load, refunds, tips, and receipts (via PayMongo and HitPay where available, subject to their availability and approval, via Manual Top-Up OCR on-device where enabled, and via Firebase).</li>
         <li>Match Customers with nearby Riders and Sellers.</li>
         <li>Show order tracking, delivery status, and ride status.</li>
         <li>Send in-app notifications about your orders, jobs, top-ups, and account status.</li>
@@ -132,7 +134,7 @@
         <li>Service providers who help run HATID, under contracts that require them to protect your data:
           <ul>
             <li>Google Firebase (authentication, database, storage, crash reports, analytics).</li>
-            <li>PayMongo and HitPay (payment processing for top-ups and payments).</li>
+            <li>PayMongo and HitPay (payment processing for top-ups and payments, where available, subject to their availability and approval).</li>
             <li>OpenStreetMap via flutter_map (maps), Google Play Services (location), and place search.</li>
           </ul>
         </li>
@@ -185,14 +187,14 @@
       <h2>10. Permissions We Ask For - and Why</h2>
       <ul>
         <li>Location (While using the App): to show your pickup / delivery point, to match you with nearby Riders, and to track an active job. Optional for Customers who type their address manually. Required for Riders while ONLINE.</li>
-        <li>Camera / Photos: to take or pick a profile photo, store photo, product photo, item photo, ID photo, or receipt photo. Only when you choose to upload one.</li>
+        <li>Camera / Photos: to take or pick a profile photo, store photo, product photo, item photo, ID photo, or Manual Top-Up receipt photo from GCash or Maya. Receipt photos for Manual Top-Up are read on-device only and are not uploaded. Only when you choose to upload one.</li>
         <li>Notifications: to show in-app notification badges. HATID uses in-app notifications only; we do not send push notifications.</li>
         <li>Internet: to load orders, maps, and payments.</li>
       </ul>
       <p>We do NOT ask for contacts, SMS, call logs, or microphone access.</p>
 
       <h2>11. Third-Party Links and Services</h2>
-      <p>The App may open links to payment pages (PayMongo, HitPay), maps (OpenStreetMap via flutter_map), or our website. Those services have their own privacy policies. We recommend you read them.</p>
+      <p>The App may open links to payment pages (PayMongo, HitPay where available), maps (OpenStreetMap via flutter_map), or our website. Those services have their own privacy policies. We recommend you read them.</p>
 
       <h2>12. Changes to This Policy</h2>
       <p>We may update this Policy when the App changes or the law changes. The updated Policy will be posted in the App and on our website, with a new "Last updated" date. Continuing to use the App after a change means you accept the new Policy.</p>
