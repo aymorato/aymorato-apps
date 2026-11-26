@@ -96,5 +96,19 @@
       "works offline": "yes"
     },
     "play": ""
+  },
+  {
+    "id": "hatid",
+    "name": "HATID: Delivery & Ride in Bicol",
+    "short": "HATID",
+    "badge": "Delivery • Ride • Bicol",
+    "tagline": "Pabili, Sakay, Padala, Express",
+    "description": "Local delivery and ride app for Bicol Region. Pabili, Sakay, Padala, Express — delivered with care.",
+    "specs": {
+      "services": "Pabili · Sakay · Padala · Express",
+      "area": "Bicol Region",
+      "works offline": "no"
+    },
+    "play": ""
   }
 ]
