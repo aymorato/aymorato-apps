@@ -66,7 +66,7 @@
       <h3>1.1 Account data (you provide it)</h3>
       <ul>
         <li>Name, phone number, and profile photo.</li>
-        <li>Role (Customer, Seller, Rider, Admin).</li>
+        <li>Role (Customer, Seller, Rider).</li>
         <li>For Sellers: store name, store photo, store address, and store contact details.</li>
         <li>For Riders: selfie, valid ID, driver's license, vehicle photo, OR/CR, and franchise documents (where required).</li>
         <li>Referral code you typed at registration (Customer only).</li>
@@ -92,7 +92,7 @@
       <h3>1.4 Device and usage data (collected automatically)</h3>
       <ul>
         <li>Device model, operating system version, App version, and language.</li>
-        <li>Crash reports and performance logs (for example, Firebase Crashlytics) to fix bugs.</li>
+        <li>Crash reports and performance logs (for example, crash reports) to fix bugs.</li>
         <li>App usage: which screens you open and which features you use, in aggregate, to improve the App.</li>
         <li>In-app notifications only. HATID does not use push notification tokens, and we do not send marketing push notifications.</li>
       </ul>
@@ -100,8 +100,8 @@
       <h3>1.5 Photos and files (you upload them)</h3>
       <ul>
         <li>Profile photos, store photos, product photos, item photos (Padala), ID photos, and vehicle photos.</li>
-        <li>Manual Top-Up receipt images from GCash or Maya are read on your device (OCR) and are NOT uploaded or stored. Only the extracted reference number, amount, date, and sender name are sent to verify the top-up and prevent duplicate use.</li>
-        <li>Photos are stored in secure cloud storage (Firebase Storage). Only the people who need to see a photo for an order or approval can see it (for example, the Customer and Rider of a job, and Admins for approval).</li>
+        <li>Manual Top-Up receipt images from GCash or Maya are read on your device and are NOT uploaded or stored. Only the extracted reference number, amount, date, and sender name are sent to verify the top-up and prevent duplicate use.</li>
+        <li>Photos are stored in secure cloud storage (Firebase Storage). Only the people who need to see a photo for an order or approval can see it (for example, the Customer and Rider of a job, and HATID for approval).</li>
       </ul>
 
       <h2>2. What We Do Not Collect</h2>
@@ -116,7 +116,7 @@
       <ul>
         <li>Create and manage your account, and verify your identity.</li>
         <li>Show you orders, jobs, stores, and Riders in your province.</li>
-        <li>Process payments, top-ups, Load, refunds, tips, and receipts (via PayMongo and HitPay where available, subject to their availability and approval, via Manual Top-Up OCR on-device where enabled, and via Firebase).</li>
+        <li>Process payments, top-ups, Load, refunds, tips, and receipts (via PayMongo and HitPay where available, subject to their availability and approval, via Manual Top-Up read on-device where enabled, and via Firebase).</li>
         <li>Match Customers with nearby Riders and Sellers.</li>
         <li>Show order tracking, delivery status, and ride status.</li>
         <li>Send in-app notifications about your orders, jobs, top-ups, and account status.</li>
@@ -130,12 +130,12 @@
       <p>We share only what is needed, and only with:</p>
       <ul>
         <li>The other party of your order: a Customer sees their Rider's name, photo, vehicle, and plate number; a Rider sees the Customer's name, phone, and delivery address for that job only; a Seller sees the Customer's name and order details for that order. Customer does NOT see other Customer's data.</li>
-        <li>Admins of your province, for approvals, support, and dispute handling. Admins see only their assigned provinces.</li>
+        <li>HATID support team, for approvals, support, and dispute handling.</li>
         <li>Service providers who help run HATID, under contracts that require them to protect your data:
           <ul>
             <li>Google Firebase (authentication, database, storage, crash reports, analytics).</li>
             <li>PayMongo and HitPay (payment processing for top-ups and payments, where available, subject to their availability and approval).</li>
-            <li>OpenStreetMap via flutter_map (maps), Google Play Services (location), and place search.</li>
+            <li>maps, Google Play Services (location), and place search.</li>
           </ul>
         </li>
         <li>Law enforcement or regulators, only when required by Philippine law or a valid court order.</li>
@@ -148,7 +148,7 @@
         <li>Order, payment, and Load records: kept for up to 5 years after the transaction, for tax, accounting, and fraud-prevention reasons required by Philippine law.</li>
         <li>Chat messages for an order: kept while the order is active and for a reasonable period after, for dispute handling.</li>
         <li>Photos for approval (ID, license): kept while your account is active, and deleted or anonymized after account deletion, except where the law requires us to keep them longer.</li>
-        <li>After you delete your account, we delete or anonymize your personal data within 30 days, except data we must keep for legal, tax, or fraud-prevention reasons. Valid ID, selfie and OR/CR are kept in private Admin records for safety and verification, and are not shown to other users.</li>
+        <li>After you delete your account, we delete or anonymize your personal data within 30 days, except data we must keep for legal, tax, or fraud-prevention reasons. Valid ID, selfie and OR/CR are kept in private HATID records for safety and verification, and are not shown to other users.</li>
       </ul>
 
       <h2>6. Your Rights (Data Privacy Act of 2012, Philippines)</h2>
@@ -160,7 +160,7 @@
         <li>Object to processing, or request deletion or blocking of your data, subject to legal requirements.</li>
         <li>Withdraw consent for optional features (for example, location access) in your device settings.</li>
       </ul>
-      <p>To exercise these rights, contact us at <a href="mailto:johnrielramirez42191@gmail.com">johnrielramirez42191@gmail.com</a>, or via Admin / Support in app. We will respond within 30 days.</p>
+      <p>To exercise these rights, contact us at <a href="mailto:johnrielramirez42191@gmail.com">johnrielramirez42191@gmail.com</a>, or via Support in app. We will respond within 30 days.</p>
 
       <h2>7. Account Deletion - How to Delete Your Data</h2>
       <p>In the App: Profile &gt; Delete Account, then confirm. Or email us at <a href="mailto:johnrielramirez42191@gmail.com">johnrielramirez42191@gmail.com</a> with the subject "Delete my HATID account" and your registered phone number.</p>
@@ -178,7 +178,7 @@
       <p>We protect your data with:</p>
       <ul>
         <li>Sign-in with phone number / OTP.</li>
-        <li>Firebase security rules that limit who can read or write each record (for example, a Rider sees only their own jobs, an Admin sees only their provinces).</li>
+        <li>We limit who can see each record (for example, a Rider sees only their own jobs).</li>
         <li>Encrypted connections (HTTPS) between the App and our servers.</li>
         <li>No storage of full bank or card numbers in HATID.</li>
       </ul>
@@ -194,7 +194,7 @@
       <p>We do NOT ask for contacts, SMS, call logs, or microphone access.</p>
 
       <h2>11. Third-Party Links and Services</h2>
-      <p>The App may open links to payment pages (PayMongo, HitPay where available), maps (OpenStreetMap via flutter_map), or our website. Those services have their own privacy policies. We recommend you read them.</p>
+      <p>The App may open links to payment pages (PayMongo, HitPay where available), maps, or our website. Those services have their own privacy policies. We recommend you read them.</p>
 
       <h2>12. Changes to This Policy</h2>
       <p>We may update this Policy when the App changes or the law changes. The updated Policy will be posted in the App and on our website, with a new "Last updated" date. Continuing to use the App after a change means you accept the new Policy.</p>
